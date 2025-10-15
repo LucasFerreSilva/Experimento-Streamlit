@@ -1,6 +1,6 @@
 # Primeira experiência com Streamlit
 
-Esta atividade foi uma prática para compreender sobre como o streamlit funciona e possiveis interações com outras tecnologias. Incentivando a pesquisa, leitura da documentação e testes de funcionalidades
+Esta atividade foi uma prática para compreender como o Streamlit funciona e suas possíveis interações com outras tecnologias, incentivando a pesquisa, a leitura da documentação e os testes de funcionalidades.
 
 ## Funcionalidades:
 
